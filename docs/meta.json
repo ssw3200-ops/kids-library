@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 18:32",
- "period": "11.16~12.15",
+ "updated": "2026-12-17 10:52",
+ "period": "11.17~12.16",
  "sample": false,
  "ages": [
   {
@@ -29,16 +29,16 @@
  "regions": {
   "서울": {
    "file": "seoul",
-   "books": 135,
-   "checked": 135,
+   "books": 133,
+   "checked": 133,
    "libs": 350,
    "lat": 37.561,
    "lon": 127.0036
   },
   "부산": {
    "file": "busan",
-   "books": 133,
-   "checked": 133,
+   "books": 132,
+   "checked": 132,
    "libs": 57,
    "lat": 35.1755,
    "lon": 129.0693
@@ -69,40 +69,40 @@
   },
   "대전": {
    "file": "daejeon",
-   "books": 145,
-   "checked": 145,
+   "books": 147,
+   "checked": 147,
    "libs": 27,
    "lat": 36.3513,
    "lon": 127.3981
   },
   "울산": {
    "file": "ulsan",
-   "books": 148,
-   "checked": 148,
+   "books": 151,
+   "checked": 151,
    "libs": 45,
    "lat": 35.577,
    "lon": 129.3449
   },
   "세종": {
    "file": "sejong",
-   "books": 178,
-   "checked": 178,
+   "books": 179,
+   "checked": 179,
    "libs": 17,
    "lat": 36.5055,
    "lon": 127.263
   },
   "경기": {
    "file": "gyeonggi",
-   "books": 119,
-   "checked": 119,
+   "books": 121,
+   "checked": 121,
    "libs": 406,
    "lat": 37.4265,
    "lon": 127.0094
   },
   "강원": {
    "file": "gangwon",
-   "books": 95,
-   "checked": 95,
+   "books": 96,
+   "checked": 96,
    "libs": 52,
    "lat": 37.6824,
    "lon": 128.3514
@@ -125,40 +125,40 @@
   },
   "전북": {
    "file": "jeonbuk",
-   "books": 95,
-   "checked": 95,
+   "books": 96,
+   "checked": 96,
    "libs": 66,
    "lat": 35.7996,
    "lon": 127.043
   },
   "전남": {
    "file": "jeonnam",
-   "books": 133,
-   "checked": 133,
-   "libs": 57,
-   "lat": 34.9191,
-   "lon": 127.1639
+   "books": 135,
+   "checked": 135,
+   "libs": 56,
+   "lat": 34.921,
+   "lon": 127.177
   },
   "경북": {
    "file": "gyeongbuk",
-   "books": 128,
-   "checked": 128,
+   "books": 130,
+   "checked": 130,
    "libs": 108,
    "lat": 36.2078,
    "lon": 129.0364
   },
   "경남": {
    "file": "gyeongnam",
-   "books": 118,
-   "checked": 118,
+   "books": 121,
+   "checked": 121,
    "libs": 126,
    "lat": 35.1869,
    "lon": 128.6154
   },
   "제주": {
    "file": "jeju",
-   "books": 169,
-   "checked": 169,
+   "books": 171,
+   "checked": 171,
    "libs": 16,
    "lat": 33.3814,
    "lon": 126.5321
