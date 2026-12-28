@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27 09:06",
- "period": "11.27~12.26",
+ "updated": "2026-12-28 09:20",
+ "period": "11.28~12.27",
  "sample": false,
  "ages": [
   {
@@ -29,72 +29,72 @@
  "regions": {
   "서울": {
    "file": "seoul",
-   "books": 132,
-   "checked": 132,
+   "books": 131,
+   "checked": 131,
    "libs": 351,
    "lat": 37.5611,
    "lon": 127.0035
   },
   "부산": {
    "file": "busan",
-   "books": 136,
-   "checked": 136,
+   "books": 135,
+   "checked": 135,
    "libs": 57,
    "lat": 35.1755,
    "lon": 129.0693
   },
   "대구": {
    "file": "daegu",
-   "books": 136,
-   "checked": 136,
+   "books": 137,
+   "checked": 137,
    "libs": 87,
    "lat": 35.8565,
    "lon": 128.5824
   },
   "인천": {
    "file": "incheon",
-   "books": 145,
-   "checked": 145,
+   "books": 140,
+   "checked": 140,
    "libs": 51,
    "lat": 37.4675,
    "lon": 126.6749
   },
   "광주": {
    "file": "gwangju",
-   "books": 145,
-   "checked": 145,
+   "books": 144,
+   "checked": 144,
    "libs": 29,
    "lat": 35.2397,
    "lon": 126.8844
   },
   "대전": {
    "file": "daejeon",
-   "books": 143,
-   "checked": 143,
+   "books": 144,
+   "checked": 144,
    "libs": 27,
    "lat": 36.3513,
    "lon": 127.3981
   },
   "울산": {
    "file": "ulsan",
-   "books": 153,
-   "checked": 153,
+   "books": 156,
+   "checked": 156,
    "libs": 45,
    "lat": 35.577,
    "lon": 129.3449
   },
   "세종": {
    "file": "sejong",
-   "books": 154,
-   "checked": 154,
+   "books": 153,
+   "checked": 153,
    "libs": 17,
    "lat": 36.5055,
    "lon": 127.263
   },
   "경기": {
    "file": "gyeonggi",
-   "books": 119,
-   "checked": 119,
+   "books": 123,
+   "checked": 123,
    "libs": 406,
    "lat": 37.4265,
    "lon": 127.0094
@@ -117,8 +117,8 @@
   },
   "충남": {
    "file": "chungnam",
-   "books": 140,
-   "checked": 140,
+   "books": 137,
+   "checked": 137,
    "libs": 62,
    "lat": 36.6284,
    "lon": 126.8208
@@ -133,24 +133,24 @@
   },
   "전남": {
    "file": "jeonnam",
-   "books": 141,
-   "checked": 141,
+   "books": 142,
+   "checked": 142,
    "libs": 56,
    "lat": 34.921,
    "lon": 127.177
   },
   "경북": {
    "file": "gyeongbuk",
-   "books": 146,
-   "checked": 146,
+   "books": 143,
+   "checked": 143,
    "libs": 108,
    "lat": 36.2064,
    "lon": 129.0461
   },
   "경남": {
    "file": "gyeongnam",
-   "books": 125,
-   "checked": 125,
+   "books": 122,
+   "checked": 122,
    "libs": 126,
    "lat": 35.1869,
    "lon": 128.6154
