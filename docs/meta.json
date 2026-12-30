@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 12:28",
- "period": "11.29~12.28",
+ "updated": "2026-12-30 10:42",
+ "period": "11.30~12.29",
  "sample": false,
  "ages": [
   {
@@ -29,11 +29,11 @@
  "regions": {
   "서울": {
    "file": "seoul",
-   "books": 130,
-   "checked": 130,
-   "libs": 351,
-   "lat": 37.5611,
-   "lon": 127.0035
+   "books": 127,
+   "checked": 127,
+   "libs": 350,
+   "lat": 37.561,
+   "lon": 127.0036
   },
   "부산": {
    "file": "busan",
@@ -45,40 +45,40 @@
   },
   "대구": {
    "file": "daegu",
-   "books": 140,
-   "checked": 140,
+   "books": 135,
+   "checked": 135,
    "libs": 87,
    "lat": 35.8565,
    "lon": 128.5824
   },
   "인천": {
    "file": "incheon",
-   "books": 135,
-   "checked": 135,
+   "books": 139,
+   "checked": 139,
    "libs": 51,
    "lat": 37.4675,
    "lon": 126.6749
   },
   "광주": {
    "file": "gwangju",
-   "books": 142,
-   "checked": 142,
+   "books": 143,
+   "checked": 143,
    "libs": 29,
    "lat": 35.2397,
    "lon": 126.8844
   },
   "대전": {
    "file": "daejeon",
-   "books": 143,
-   "checked": 143,
+   "books": 140,
+   "checked": 140,
    "libs": 27,
    "lat": 36.3513,
    "lon": 127.3981
   },
   "울산": {
    "file": "ulsan",
-   "books": 153,
-   "checked": 153,
+   "books": 156,
+   "checked": 156,
    "libs": 45,
    "lat": 35.577,
    "lon": 129.3449
@@ -93,8 +93,8 @@
   },
   "경기": {
    "file": "gyeonggi",
-   "books": 121,
-   "checked": 121,
+   "books": 118,
+   "checked": 118,
    "libs": 406,
    "lat": 37.4265,
    "lon": 127.0094
@@ -109,8 +109,8 @@
   },
   "충북": {
    "file": "chungbuk",
-   "books": 156,
-   "checked": 156,
+   "books": 155,
+   "checked": 155,
    "libs": 54,
    "lat": 36.8092,
    "lon": 127.7046
@@ -133,16 +133,16 @@
   },
   "전남": {
    "file": "jeonnam",
-   "books": 141,
-   "checked": 141,
-   "libs": 56,
-   "lat": 34.921,
-   "lon": 127.177
+   "books": 143,
+   "checked": 143,
+   "libs": 57,
+   "lat": 34.9191,
+   "lon": 127.1639
   },
   "경북": {
    "file": "gyeongbuk",
-   "books": 135,
-   "checked": 135,
+   "books": 142,
+   "checked": 142,
    "libs": 108,
    "lat": 36.2064,
    "lon": 129.0461
